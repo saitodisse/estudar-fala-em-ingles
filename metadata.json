@@ -1,0 +1,6 @@
+{
+  "name": "FluencyLoop",
+  "description": "Daily English learning application focusing on conversational fluency.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
